@@ -1,0 +1,139 @@
+* {
+    margin: 0%;
+    padding: 0%;
+
+}
+
+.headbar {
+    margin: 0px auto 0px auto;
+}
+
+header {
+    margin-right: auto;
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 2%;
+    background-color: rgba(0, 0, 0, 0.366);
+    color: white;
+    text-align: center;
+
+    font-size: 14px;
+
+
+}
+
+header div {
+    margin: 14px auto 14px auto;
+}
+
+nav {
+    display: flex;
+}
+
+a {
+    text-decoration: none;
+    padding: 20px;
+    padding: auto;
+    color: rgb(255, 251, 251);
+    font-size: 20px;
+}
+
+.search input {
+    width: 22vw;
+    height: 50px;
+    border-color: transparent;
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+
+}
+
+.search button {
+    padding-left: 3%;
+    padding-right: 3%;
+    height: 50px;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+    border-color: transparent;
+    cursor: pointer;
+
+}
+
+.search {
+    display: flex;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+.midbnr {
+    background: #2A7B9B;
+    background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgb(220, 204, 60) 100%);
+    width: auto;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.cardbox {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    text-align: center;
+
+}
+
+.card {
+    height: 150px;
+    width: 99%;
+    background-color: hwb(139 43% 24%);
+    align-content: center;
+    border-radius: 10px;
+    box-shadow: 1px 3px 6px 1px black;
+    
+
+
+}
+@keyframes hoverclr {
+    0%{background: linear-gradient(90deg, rgb(22, 33, 37) 0%, rgb(116, 201, 151) 50%, rgb(60, 220, 87) 100%);
+    width: auto;}
+    50%{background: linear-gradient(90deg, rgb(142, 171, 182) 0%, rgb(156, 235, 189) 50%, rgb(220, 204, 60) 100%);
+    width: auto;}
+    100%{background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgb(11, 131, 167) 50%, rgb(119, 220, 60) 100%);
+    width: auto;}
+    
+}
+
+.card:hover {
+    /* transform: scale(1); */
+    animation: hoverclr 1s ease-in 0s infinite ;
+}
+
+.footbar {
+    display: flex;
+    justify-content: space-around;
+    font-size: 20px;
+
+    color: white;
+    padding: 20px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+
+
+}
+
+footer a {
+    color: white;
+}
+
+.ftrbar {
+    background-color: #1a1414d3;
+}
+
+footer p {
+    text-align: center;
+    color: white;
+}
